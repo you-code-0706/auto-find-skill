@@ -1,0 +1,13 @@
+# Agent Skill Configuration Example
+# Copy this file to ~/.agent-skill-config.yaml and modify as needed
+
+# Current agent type
+# Options: claude, trae, openai, gemini, cursor, copilot, windsurf, cline, aider, kimi, qwen
+current_agent: trae
+
+# Skill root directory (optional, overrides default mapping)
+# skill_home: ~/.trae-cn/skills
+
+# Default translation language
+# Options: zh-CN, zh-TW, en-US, ja-JP, ko-KR, de-DE, fr-FR, es-ES
+default_language: zh-CN
